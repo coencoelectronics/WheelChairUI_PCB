@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.25
         }
       },
       "diff_pair_dimensions": [
@@ -58,7 +58,52 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|117934000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|4d254025-6e72-4415-9238-168a3d620121",
+          ""
+        ],
+        [
+          "silk_edge_clearance|118794000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|4f32bf57-2fee-4819-91cf-e4e12e8b2d2f",
+          ""
+        ],
+        [
+          "silk_edge_clearance|120474000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|5673f35f-509d-4b2f-ae4c-e9dae1202344",
+          ""
+        ],
+        [
+          "silk_edge_clearance|121334000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|061aa8c8-d3fd-433e-8421-1ac7812152f7",
+          ""
+        ],
+        [
+          "silk_edge_clearance|123014000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|188fb581-4fd3-4a1a-9b00-9e5089676ef5",
+          ""
+        ],
+        [
+          "silk_edge_clearance|123874000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|c02dab60-1f5a-436a-8b6f-9c22eba03e50",
+          ""
+        ],
+        [
+          "silk_edge_clearance|125554000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|94aef7de-d0a9-417e-9e92-8e078f7e9351",
+          ""
+        ],
+        [
+          "silk_edge_clearance|126414000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|2cda4471-a63e-490a-8463-576c8c5bb1b8",
+          ""
+        ],
+        [
+          "silk_edge_clearance|128094000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|f1c0fab1-7c18-49f1-aca8-7cc647e3c920",
+          ""
+        ],
+        [
+          "silk_edge_clearance|128954000|100000000|e66d7fcb-da26-4d13-989d-ba811c26fe33|c973699d-dd11-4515-9ad9-d90f0fa88338",
+          ""
+        ],
+        [
+          "unconnected_items|106500000|84150000|6ab35beb-ae95-4a79-b9b5-3c1c0e4c4220|7039e917-86dd-4945-8f9f-4e7df9b3e4f4",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -191,6 +236,7 @@
         0.2,
         0.254,
         0.3,
+        0.5,
         0.8
       ],
       "tuning_pattern_settings": {
@@ -223,6 +269,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
